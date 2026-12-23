@@ -278,3 +278,7 @@ The HTTP client uses `curl_cffi` with Chrome TLS impersonation and multi host DN
 - [OpenRouter](https://openrouter.ai)
 - [ArtificialAnalysis.ai](https://artificialanalysis.ai)
 - [models.dev](https://models.dev)
+
+## License
+
+MIT, see [LICENSE](LICENSE).
